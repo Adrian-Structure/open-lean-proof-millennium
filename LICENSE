@@ -1,0 +1,36 @@
+open-lean-proof-millennium
+Lean 4 companion material to "Die Gestalt der Primzahlen" (R. E. Adrian, 2026)
+
+Copyright © 2026 Roberto Ernesto Adrian. All rights reserved.
+
+Permission is granted only to view, clone, build and verify this repository for the
+purpose of scientific review and reproduction of the stated results. Any other use, in
+particular commercial use, modification for redistribution, or incorporation into other
+works, requires a prior written license from the copyright holder. No patent license,
+express or implied, is granted.
+
+Third-party software. This repository does not contain third-party source code. The Lean
+toolchain, Mathlib and the packages pinned in lean/lake-manifest.json are fetched separately
+at build time and remain under their own licenses (Mathlib: Apache License 2.0, including the
+formalisation of the Riemann zeta function by David Loeffler and Michael Stoll). Nothing in
+this file grants or restricts rights in that software. The proposition RiemannHypothesis used
+in this repository is Mathlib's unmodified definition.
+
+-------------------------------------------------------------------------------------------
+
+Deutsche Fassung
+
+Copyright © 2026 Roberto Ernesto Adrian. Alle Rechte vorbehalten.
+
+Gestattet ist ausschließlich, dieses Repository zum Zweck der wissenschaftlichen Prüfung und
+der Reproduktion der angegebenen Ergebnisse anzusehen, zu klonen, zu bauen und nachzuprüfen.
+Jede andere Nutzung, insbesondere eine kommerzielle Nutzung, eine Veränderung zum Zweck der
+Weitergabe oder die Übernahme in andere Werke, bedarf einer vorherigen schriftlichen Lizenz
+des Rechteinhabers. Eine Patentlizenz wird weder ausdrücklich noch stillschweigend erteilt.
+
+Software Dritter. Dieses Repository enthält keinen Quellcode Dritter. Die Lean-Toolchain,
+Mathlib und die in lean/lake-manifest.json gepinnten Pakete werden beim Bau getrennt geladen
+und stehen unter ihren eigenen Lizenzen (Mathlib: Apache License 2.0, einschließlich der
+Formalisierung der Riemannschen Zetafunktion von David Loeffler und Michael Stoll). Diese Datei
+räumt an dieser Software keine Rechte ein und beschränkt keine. Die in diesem Repository
+verwendete Aussage RiemannHypothesis ist Mathlibs unveränderte Definition.
